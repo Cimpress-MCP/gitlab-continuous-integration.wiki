@@ -1,5 +1,3 @@
-# Usage
-
 * [React Single Page Application example](#react-spa)
 
 ## react-spa
